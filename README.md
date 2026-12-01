@@ -299,6 +299,20 @@ Gelman, Andrew, and Jennifer Hill. 2007. *Data Analysis Using Regression and Mul
 
 ---
 
+## Final assessment: work packages
+
+Each work package is a zipped folder with the assessment brief, the proposed analytical strategy for your project (PDF), the data, and a README that tells you where to start. Download yours, unzip it, and follow section 5 of the strategy ("What you have to do").
+
+| Student | Project | Data | Download |
+|---|---|---|---|
+| Samuele Bernardi | EU soft law and limited competence | EUR-Lex acts | [Workpackage-Bernardi.zip](https://github.com/KevinKoehlerSSSA/Quant_PhD/raw/main/Workpackages/Workpackage-Bernardi.zip) (1 MB) |
+| Matilde Bufano | Proxies and attribution in cyber operations | EuRepoC | [Workpackage-Bufano.zip](https://github.com/KevinKoehlerSSSA/Quant_PhD/raw/main/Workpackages/Workpackage-Bufano.zip) (4 MB) |
+| Catharina Chulick | Challenging EU sanctions in court | General Court judgments (CELLAR) | [Workpackage-Chulick.zip](https://github.com/KevinKoehlerSSSA/Quant_PhD/raw/main/Workpackages/Workpackage-Chulick.zip) (15 MB) |
+| Ikram Jarmouni | Gender and violence in pushbacks on the Balkan route | BVMN testimonies | [Workpackage-Jarmouni.zip](https://github.com/KevinKoehlerSSSA/Quant_PhD/raw/main/Workpackages/Workpackage-Jarmouni.zip) (3 MB) |
+| Ksenia Kumanina | ISWAP, ISSP and JNIM after 2022 | UCDP GED | [Workpackage-Kumanina.zip](https://github.com/KevinKoehlerSSSA/Quant_PhD/raw/main/Workpackages/Workpackage-Kumanina.zip) (40 MB) |
+
+---
+
 ## Logistics
 
 ### Software
