@@ -50,8 +50,8 @@ By the end of the course, participants will be able to:
 | 6 | Tue 24 Nov 2026 | 14:00–16:00 | Sede Centrale, Aula 2 | Panel data: within and between, pooling |
 | 7 | Tue 24 Nov 2026 | 16:00–18:00 | Palazzo via Maffi, Aula 3 EMbeDS | Multilevel data |
 | 8 | Tue 1 Dec 2026 | 14:00–16:00 | Sede Centrale, Aula 2 | Matching and difference-in-differences |
-| 9 | Wed 9 Dec 2026 (to be confirmed) | 11:00–13:00 | To be announced | Quantitative approaches in International Law I |
-| 10 | Wed 16 Dec 2026 (to be confirmed) | 11:00–13:00 | To be announced | Quantitative approaches in International Law II |
+| 9 | Mon 7 Dec 2026 | 14:00–16:00 | Aula 5 | Quantitative approaches in International Law I |
+| 10 | Thu 17 Dec 2026 | 10:00–12:00 | Aula 4 | Quantitative approaches in International Law II |
 
 Sessions 6 and 7 are back to back in two different buildings.
 
@@ -291,11 +291,11 @@ Gelman, Andrew, and Jennifer Hill. 2007. *Data Analysis Using Regression and Mul
 
 ### Session 9: *To be announced*
 
-*Wed 9 Dec 2026 (to be confirmed), 11:00–13:00*
+*Mon 7 Dec 2026, 14:00–16:00, Aula 5*
 
 ### Session 10: *To be announced*
 
-*Wed 16 Dec 2026 (to be confirmed), 11:00–13:00*
+*Thu 17 Dec 2026, 10:00–12:00, Aula 4*
 
 ---
 
