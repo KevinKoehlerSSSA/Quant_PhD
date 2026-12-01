@@ -277,7 +277,7 @@ Gelman, Andrew, and Jennifer Hill. 2007. *Data Analysis Using Regression and Mul
 
 **Lab**
 
-- [Session 8 lab](Session-08-Lab.md): step-by-step instructions and prompts for Lab A (replicate the DiD) and Lab B (look at the data).
+- [Session 8 lab](Session-08-Lab.md): step-by-step instructions and the prompt for the lab (checking Jesse Frederik's critique of the DiD with one plot).
 
 **Background readings**
 

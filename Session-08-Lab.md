@@ -1,14 +1,18 @@
-# Session 8 lab: difference-in-differences
+# Session 8 lab: checking the critique
 
-Today you replicate the main result of Cremaschi, Rettl, Cappelluti & De Vries (2025), "Geographies of Discontent: Public Service Deprivation and the Rise of the Far Right in Italy" (Lab A). Then you look at the data behind it (Lab B).
+Cremaschi, Rettl, Cappelluti & De Vries (2025), "Geographies of Discontent: Public Service Deprivation and the Rise of the Far Right in Italy", use a difference-in-differences design: a 2010 reform affected Italian municipalities below 5,000 inhabitants (3,000 in mountain areas), and the far-right vote grew more in those municipalities afterwards.
+
+Jesse Frederik ([jessefrederik.com/cremaschi](https://jessefrederik.com/cremaschi/)) argues that this is not an effect of the reform but a **size gradient**: far-right support was growing faster in small towns than in large ones anyway, and because the reform hit only small towns, the DiD picks up that gradient.
+
+In this lab you check the critique with one plot. We develop the prompt together in class.
 
 The data are in [`cremaschi_panel.csv`](cremaschi_panel.csv), prepared from the authors' replication package. It has one row per municipality and national election (2001, 2006, 2008, 2013, 2018).
 
+Work in pairs. After the lab, add one line to your `log.md`: something the agent got wrong, or claimed to have done, and how you caught it.
+
 ---
 
-## Lab A: replicate the DiD
-
-### Step 1: data and working directory
+## Step 1: data and working directory
 
 Download [`cremaschi_panel.csv`](cremaschi_panel.csv) into the `Data` folder of your course project folder. Then check in the R console that R is looking at the course folder:
 
@@ -27,7 +31,7 @@ setwd("~/Documents/Quant_PhD")   # Mac/Linux: replace with the path to your fold
 
 If you opened the course as an RStudio project (`.Rproj`), the working directory is already set.
 
-### Step 2: OpenCode in the same folder, with the current AGENTS.md
+## Step 2: OpenCode in the same folder, with the current AGENTS.md
 
 OpenCode must work in the same folder as R, otherwise it will not find `Data/` and will write the script somewhere else.
 
@@ -36,63 +40,38 @@ OpenCode must work in the same folder as R, otherwise it will not find `Data/` a
 
 Make sure you use the current version of `AGENTS.md`. To be sure, download [the one in this repository](AGENTS.md) and overwrite your local copy in the course folder. Then type `/new` in OpenCode so that it starts a new session and reads the new file.
 
-### Step 3: run the prompt
+## Step 3: from the critique to a plot
+
+We answer these questions together in class before writing the prompt:
+
+1. How could we check the critique?
+2. Given the DiD logic, what would we like to see? First: what changes?
+3. How can we look at this graphically? What decides treatment status?
+4. What would we expect to see if the authors' argument held?
+5. What would the prompt be?
+
+## Step 4: run the prompt
 
 Paste the prompt into OpenCode. Use *Plan* mode first (`Shift+Tab` in the terminal, `Tab` in the desktop app), read the plan, then switch to *Build* and let it run.
 
 ```text
-Write scripts/lab_did.R. Load Data/cremaschi_panel.csv (Cremaschi et al. 2025): one row per municipality (id) and national election (year: 2001, 2006, 2008, 2013, 2018); treated = 1 if affected by the 2010 reform; farright = far-right vote share (0-1); pop2008 = population 2008. Report rows, municipalities, treated municipalities. (1) Mean farright by year for treated and controls, and the 2x2 DiD of the means before (2001-08) and after (2013-18). (2) TWFE: farright on treated x post (2013, 2018), municipality and year fixed effects, SEs clustered by municipality (fixest). (3) Event study: treated x each election, 2008 = reference; plot with 95% intervals. Run it.
+Write scripts/lab_did.R. Load Data/cremaschi_panel.csv (Cremaschi et al. 2025): one row per municipality (id) and national election (year: 2001, 2006, 2008, 2013, 2018); treated = 1 if affected by the 2010 reform; farright = far-right vote share (0-1); pop2008 = population 2008.
+
+Plot the change in far-right support (post-2010 minus pre-2010: mean 2013-2018 minus mean 2001-2008, one point per municipality) by population (log scale, labelled in inhabitants); draw a vertical line at the treatment threshold (5,000). Fill the treated municipalities in red and the untreated in blue. Show the average change in treated (red) and untreated (blue) municipalities as horizontal lines, each on its own side of the threshold: red from the left edge to 5,000, blue from 5,000 to the right edge. Run it.
 ```
 
-### Step 4: open the script in R and examine it
+## Step 5: open the script in R and examine it
 
 Open `scripts/lab_did.R` in RStudio and read it line by line.
 
-- **Does it do what it is supposed to do?** Check each part against the prompt. Is "post" 2013 and 2018, and not only 2018? Is 2008 the reference year in the event study? Are the standard errors clustered by municipality?
+- **Does it do what it is supposed to do?** Is the change computed from the period means (2013-2018 minus 2001-2008), not from two single elections? Is treatment taken from the `treated` variable? Is the population axis labelled in inhabitants, not in logs? Do the two average lines stop at the threshold?
 - **Does it run?** Clear the environment and run the whole script yourself (`Ctrl/Cmd+Shift+Enter`). Do not rely on the agent saying that it ran.
 
-Then check the output against known values. Do not ask the agent.
+Check against known values, without asking the agent: 7,964 municipalities; average change +2.27 points for the treated and +0.73 for the controls. Their difference, 1.54 points, is the published DiD estimate.
 
-1. Does the data have 39,820 rows, 7,964 municipalities and 5,174 treated municipalities?
-2. Is the TWFE estimate 0.015 (SE 0.001), as in Table 1 of the paper?
-3. Is the 2018 event-study coefficient about 0.019, as in Figure 2a?
+## Step 6: interpret
 
-### Step 5: interpret
+Write one or two sentences each, without asking the agent:
 
-Write one or two sentences each.
-
-- **The 2x2 DiD:** what is being compared with what? What does the number mean in percentage points?
-- **The TWFE estimate:** how does it compare with the 2x2 DiD, and why?
-- **The event study:** what do the 2013 and 2018 coefficients say about the effect of the reform? What do the 2001 and 2006 coefficients say about the years *before* the reform?
-
----
-
-## Lab B: look at the data
-
-### Step 1: run the prompt
-
-In the same OpenCode session, paste the prompt (Plan first, then Build).
-
-```text
-Add to scripts/lab_did.R: make a data frame with one row per municipality containing treated, pop2008, before (mean far-right share 2001-2008), after (mean 2013-2018) and change (after minus before). Draw three scatterplots, treated municipalities in red and controls in blue: (1) after (y) against before (x), with the 45-degree line; (2) after (y) against log(pop2008) (x), with vertical lines at 3,000 and 5,000 inhabitants; (3) change (y) against log(pop2008) (x), with the same vertical lines, adding the mean change in bins of about 80 municipalities sorted by population. Label the population axis in inhabitants. Run it.
-```
-
-### Step 2: open the script in R and examine it
-
-Open `scripts/lab_did.R` again and read the new part.
-
-- **Does it do what it is supposed to do?** Are "before" and "after" the right averages? Is the population axis labelled in inhabitants, not in logs? Are the vertical lines at 3,000 and 5,000? Are the bins built from municipalities sorted by population?
-- **Does it run?** Run the whole script yourself, from a clean environment.
-
-### Step 3: examine and interpret the three plots
-
-Describe each plot in one sentence, without asking the agent:
-
-1. **Plot 1 (after against before):** where are the red and the blue points? Mostly above or below the 45-degree line?
-2. **Plot 2 (after against population):** where are the red and the blue points? Do they overlap anywhere?
-3. **Plot 3 (change against population):** how does the change vary with population? Is there a jump at 5,000 inhabitants?
-
-Then answer together:
-
-- **What do the plots tell us?** What do the treated and the control municipalities look like, and how did their vote change?
-- **Does the identification assumption hold?** DiD assumes that, without the reform, treated and control municipalities would have followed parallel trends. Do the plots make that assumption believable? Be ready to explain your answer to the class.
+- **Compare your plot with the one we expected.** Is there a clear step at 5,000? Do the municipalities cluster around their group's average, or do they follow a trend in size?
+- **What does this do to the identifying assumption?** DiD assumes that, without the reform, treated and control municipalities would have followed parallel trends. Be ready to explain your answer to the class.
