@@ -53,8 +53,6 @@ By the end of the course, participants will be able to:
 | 9 | Mon 7 Dec 2026 | 14:00–16:00 | Aula 5 | Quantitative approaches in International Law I |
 | 10 | Thu 17 Dec 2026 | 10:00–12:00 | Aula 4 | Quantitative approaches in International Law II |
 
-Sessions 6 and 7 are back to back in two different buildings.
-
 ## Readings
 
 The **[course reader](Course-Reader.pdf)** is the main reading for each session. It explains the material in plain language with four examples, introduced in Section 1: Goldsmith & Horiuchi (2012) throughout Parts I–IV, Acemoglu et al. (2008) for panel data, Gelman & Hill (2007) for multilevel models and Cremaschi et al. (2025) for difference-in-differences. The page numbers below refer to the reader. The other readings listed for each session are background: read them to go deeper or to see the same material in the language of the field.
