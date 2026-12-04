@@ -287,6 +287,11 @@ Gelman, Andrew, and Jennifer Hill. 2007. *Data Analysis Using Regression and Mul
 
 *Taught by Prof. Lorenzo Gasbarri. Details to be announced.*
 
+**Readings for Sessions 9–10**
+
+- Puig (2014), "Social Capital in the Arbitration Market." *European Journal of International Law* 25 (2): 387–424. Network analysis of appointments of arbitrators in ICSID proceedings, 1972–2014.
+- Ridi & Schultz (2025), "Distantly Reading the *Recueil des Cours*: Authority and Authorities in the History of the Hague Academy of International Law." *European Journal of International Law* 36 (1): 247–261. Citation and network analysis of the Hague Academy lectures.
+
 ### Session 9: *To be announced*
 
 *Mon 7 Dec 2026, 14:00–16:00, Aula 5*
@@ -339,3 +344,5 @@ Participants must be able to explain every line they submit and justify every an
 - **Keele, Luke, Randolph T. Stevenson, and Felix Elwert.** 2020. "The Causal Interpretation of Estimated Associations in Regression Models." *Political Science Research and Methods* 8 (1): 1–13.
 - **Kennedy, Ryan, and Philip Waggoner.** 2021. *Introduction to R for Social Scientists: A Tidy Programming Approach*. Chapman & Hall/CRC.
 - **Menard, Scott W.** 2008. *Applied Logistic Regression Analysis*. Thousand Oaks, CA: Sage Publications.
+- **Puig, Sergio.** 2014. "Social Capital in the Arbitration Market." *European Journal of International Law* 25 (2): 387–424. [doi:10.1093/ejil/chu045](https://doi.org/10.1093/ejil/chu045)
+- **Ridi, Niccolò, and Thomas Schultz.** 2025. "Distantly Reading the *Recueil des Cours*: Authority and Authorities in the History of the Hague Academy of International Law." *European Journal of International Law* 36 (1): 247–261. [doi:10.1093/ejil/chaf019](https://doi.org/10.1093/ejil/chaf019)
